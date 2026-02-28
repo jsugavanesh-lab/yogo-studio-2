@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Yoga Studio</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <div class="dashboard-wrapper">
+        <!-- Sidebar (Desktop and Offcanvas for Mobile/Tablet) -->
+        <aside class="sidebar d-none d-lg-flex flex-column text-white">
+            <div class="p-4 border-bottom border-white border-opacity-10 text-center">
+                <a href="index.html" class="navbar-brand justify-content-center m-0">
+                    <i class="bi bi-flower1 gold-text"></i>
+                    <span>Yoga Studio</span>
+                </a>
+            </div>
+            <nav class="nav flex-column mt-3">
+                <a href="#" class="nav-link active"><i class="bi bi-speedometer2 me-2"></i> Analytics</a>
+                <a href="#" class="nav-link"><i class="bi bi-people me-2"></i> Users</a>
+                <a href="#" class="nav-link"><i class="bi bi-bag-check me-2"></i> Orders</a>
+                <a href="#" class="nav-link"><i class="bi bi-chat-dots me-2"></i> Messages</a>
+                <a href="#" class="nav-link mt-auto mb-4" id="logout-btn"><i class="bi bi-box-arrow-left me-2"></i>
+                    Logout</a>
+            </nav>
+        </aside>
+
+        <!-- Offcanvas Sidebar for Tablet/Mobile -->
+        <div class="offcanvas offcanvas-start sidebar" tabindex="-1" id="dashSidebar">
+            <div class="offcanvas-header border-bottom border-white border-opacity-10">
+                <a href="index.html" class="navbar-brand m-0">
+                    <i class="bi bi-flower1 gold-text"></i>
+                    <span>Yoga Studio</span>
+                </a>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+            </div>
+            <div class="offcanvas-body p-0">
+                <nav class="nav flex-column mt-3">
+                    <a href="#" class="nav-link active"><i class="bi bi-speedometer2 me-2"></i> Analytics</a>
+                    <a href="#" class="nav-link"><i class="bi bi-people me-2"></i> Users</a>
+                    <a href="#" class="nav-link"><i class="bi bi-bag-check me-2"></i> Orders</a>
+                    <a href="#" class="nav-link"><i class="bi bi-chat-dots me-2"></i> Messages</a>
+                    <a href="#" class="nav-link border-top mt-5" id="logout-btn-mob"><i
+                            class="bi bi-box-arrow-left me-2"></i>
+                        Logout</a>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="dashboard-content w-100">
+            <!-- Topbar -->
+            <div class="d-flex justify-content-between align-items-center mb-5">
+                <div class="d-flex align-items-center gap-3">
+                    <button class="btn btn-soft d-lg-none" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#dashSidebar">
+                        <i class="bi bi-list fs-4"></i>
+                    </button>
+                    <h3 class="mb-0">Dashboard <span class="gold-text">Overview</span></h3>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                    <div id="theme-toggle" class="theme-toggle shadow-sm"><i class="bi bi-moon-stars"></i></div>
+                    <div class="dropdown">
+                        <button class="btn btn-soft p-1 rounded-circle border" type="button" data-bs-toggle="dropdown">
+                            <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&q=80&w=40"
+                                class="rounded-circle" alt="Admin">
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+                            <li><a class="dropdown-item" href="#">Profile</a></li>
+                            <li><a class="dropdown-item" href="#">Settings</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-3 g-md-4 mb-5">
+                <div class="col-6 col-md-3">
+                    <div class="card-luxury p-3 p-md-4">
+                        <p class="text-muted small text-uppercase fw-bold mb-1">Total Users</p>
+                        <h2 class="mb-0">1,280</h2>
+                        <span class="text-success small d-none d-sm-inline"><i class="bi bi-arrow-up"></i> 12%</span>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="card-luxury p-3 p-md-4">
+                        <p class="text-muted small text-uppercase fw-bold mb-1">Revenue</p>
+                        <h2 class="mb-0">$45.2k</h2>
+                        <span class="text-success small d-none d-sm-inline"><i class="bi bi-arrow-up"></i> 8%</span>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="card-luxury p-3 p-md-4">
+                        <p class="text-muted small text-uppercase fw-bold mb-1">Orders</p>
+                        <h2 class="mb-0">142</h2>
+                        <span class="text-danger small d-none d-sm-inline"><i class="bi bi-arrow-down"></i> 3%</span>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="card-luxury p-3 p-md-4">
+                        <p class="text-muted small text-uppercase fw-bold mb-1">Messages</p>
+                        <h2 class="mb-0">12</h2>
+                        <span class="badge bg-gold text-dark d-none d-sm-inline">Urgent</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Activity Table -->
+            <div class="card-luxury p-4 overflow-hidden">
+                <h4 class="mb-4">Recent Bookings</h4>
+                <div class="table-responsive">
+                    <table class="table align-middle">
+                        <thead class="bg-soft">
+                            <tr>
+                                <th>Client</th>
+                                <th>Class</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                                <th class="text-end">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Alice Thompson</td>
+                                <td>Vinyasa Flow</td>
+                                <td>Sep 12, 2026</td>
+                                <td><span class="badge bg-success bg-opacity-10 text-success p-2 px-3">Confirmed</span>
+                                </td>
+                                <td class="text-end"><button class="btn btn-sm btn-soft rounded-pill px-3">View</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Robert Fox</td>
+                                <td>Hatha Yoga</td>
+                                <td>Sep 11, 2026</td>
+                                <td><span class="badge bg-warning bg-opacity-10 text-warning p-2 px-3">Pending</span>
+                                </td>
+                                <td class="text-end"><button class="btn btn-sm btn-soft rounded-pill px-3">View</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Nav Toggle (Fixed) -->
+    <div class="d-lg-none position-fixed bottom-0 start-0 m-4 z-3">
+        <button class="btn btn-luxury rounded-pill shadow" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#dashMobileMenu">
+            <i class="bi bi-grid-fill"></i>
+        </button>
+    </div>
+
+    <!-- Mobile Dashboard Menu -->
+    <div class="offcanvas offcanvas-start bg-emerald text-white" id="dashMobileMenu">
+        <div class="offcanvas-header border-bottom border-white border-opacity-10">
+            <h5 class="offcanvas-title">Dashboard</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body p-0">
+            <nav class="nav flex-column mb-4">
+                <a href="#" class="nav-link text-white py-3 px-4 active"><i class="bi bi-speedometer2 me-2"></i>
+                    Analytics</a>
+                <a href="#" class="nav-link text-white py-3 px-4"><i class="bi bi-people me-2"></i> Users</a>
+                <a href="#" class="nav-link text-white py-3 px-4"><i class="bi bi-bag-check me-2"></i> Orders</a>
+                <a href="#" class="nav-link text-white py-3 px-4"><i class="bi bi-chat-dots me-2"></i> Messages</a>
+            </nav>
+
+            <div class="px-4 py-3 border-top border-white border-opacity-10">
+                <p class="small text-white opacity-50 mb-3">Return to Site</p>
+                <nav class="nav flex-column gap-2">
+                    <a href="index.html" class="nav-link text-white p-0 hover-gold"><i class="bi bi-house me-2"></i>
+                        Home</a>
+                    <a href="blog.html" class="nav-link text-white p-0 hover-gold"><i
+                            class="bi bi-journal-text me-2"></i> Blog</a>
+                    <a href="contact.html" class="nav-link text-white p-0 hover-gold"><i
+                            class="bi bi-envelope me-2"></i> Contact</a>
+                </nav>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/dashboard.js"></script>
+</body>
+
+</html>

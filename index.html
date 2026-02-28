@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoga Studio | Find Your Inner Peace</title>
+    <meta name="description" content="High-end luxury yoga studio for meditation and wellness.">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <a href="index.html" class="navbar-brand">
+                    <i class="bi bi-flower1"></i>
+                    <span>Yoga Studio</span>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="desktop-nav align-items-center">
+                    <ul class="nav">
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Home</a>
+                            <ul class="dropdown-menu border-0 shadow-sm">
+                                <li><a class="dropdown-item" href="index.html">Home 1 (Classic)</a></li>
+                                <li><a class="dropdown-item" href="home-2.html">Home 2 (Mindfulness)</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                        <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                        <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                        <li class="nav-item"><a href="pricing.html" class="nav-link">Pricing</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="d-flex align-items-center gap-2 gap-md-3">
+                    <!-- Theme Toggle -->
+                    <div id="theme-toggle" class="theme-toggle">
+                        <i class="bi bi-moon-stars"></i>
+                    </div>
+
+                    <!-- Actions -->
+                    <div class="d-flex gap-2">
+                        <a href="login.html" class="btn btn-outline-luxury py-2 px-2 px-md-3" title="Login">
+                            <span class="d-none d-lg-inline">Login</span>
+                            <i class="bi bi-person-circle d-inline d-lg-none fs-4"></i>
+                        </a>
+                        <a href="dashboard.html" class="btn btn-luxury py-2 px-2 px-md-3" title="Dashboard">
+                            <span class="d-none d-lg-inline">Dashboard</span>
+                            <i class="bi bi-grid-fill d-inline d-lg-none fs-4"></i>
+                        </a>
+                    </div>
+
+                    <!-- Mobile Toggle -->
+                    <button class="mobile-toggle btn fs-2 text-white p-0 ms-1" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#mobileMenu">
+                        <i class="bi bi-list"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu (Offcanvas) -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+        <div class="offcanvas-header border-bottom-gold-20">
+            <h5 class="offcanvas-title offcanvas-logo">
+                <i class="bi bi-flower1 gold-text"></i>
+                <span>Yoga Studio</span>
+            </h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <ul class="nav flex-column mb-auto">
+                <li class="nav-item">
+                    <a class="nav-link d-flex justify-content-between align-items-center" data-bs-toggle="collapse"
+                        href="#homeSubmenu">
+                        Home <i class="bi bi-chevron-down small"></i>
+                    </a>
+                    <div class="collapse" id="homeSubmenu">
+                        <ul class="nav flex-column ps-3 mb-2">
+                            <li><a href="index.html" class="nav-link active border-bottom-0 py-2">Home 1</a></li>
+                            <li><a href="home-2.html" class="nav-link border-bottom-0 py-2 text-white-50">Home 2</a>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                <li class="nav-item"><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+            </ul>
+
+            <div class="mt-4 pt-4 border-top border-white-10">
+                <div class="d-grid gap-3 mb-4">
+                    <a href="login.html" class="btn btn-outline-luxury w-100">Login</a>
+                    <a href="register.html" class="btn btn-luxury offcanvas-cta w-100">Get Started</a>
+                </div>
+
+                <div class="offcanvas-social d-flex justify-content-center gap-3">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#"><i class="bi bi-youtube"></i></a>
+                </div>
+                <div class="text-center mt-3">
+                    <small class="text-white-50">© 2026 Yoga Studio</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="section-py bg-soft">
+            <div class="container">
+                <div class="row align-items-center min-vh-75">
+                    <div class="col-lg-6">
+                        <h6 class="text-uppercase fw-bold gold-text mb-3">Begin Your Journey</h6>
+                        <h1 class="display-3 mb-4">Find Your <span class="gold-text">Inner Peace</span> & Harmony</h1>
+                        <p class="lead mb-5 opacity-75">Experience the ultimate luxury yoga and meditation retreat. Our
+                            world-class instructors guide you through a transformative journey of self-discovery.</p>
+                        <div class="d-flex gap-3 flex-wrap">
+                            <a href="services.html" class="btn btn-luxury">View Classes</a>
+                            <a href="about.html" class="btn btn-outline-luxury">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 mt-5 mt-lg-0">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=800"
+                                alt="Yoga Session" class="img-fluid rounded-4 shadow-lg">
+                            <div
+                                class="position-absolute bottom-0 start-0 bg-white p-4 rounded-4 shadow m-4 d-none d-md-block">
+                                <h5 class="mb-1">10+ Years</h5>
+                                <p class="small mb-0 text-muted">Of Professional Experience</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="section-py">
+            <div class="container text-center">
+                <div class="row justify-content-center mb-5">
+                    <div class="col-lg-7">
+                        <h2 class="mb-4">Why Choose Our Studio?</h2>
+                        <p class="text-muted">We provide a premium environment designed to help you disconnect from the
+                            world and reconnect with yourself.</p>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card-luxury">
+                            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&q=80&w=200"
+                                alt="Physical Health" class="rounded-circle mx-auto mb-4 shadow-sm" width="80"
+                                height="80" style="object-fit: cover; border: 2px solid var(--gold);">
+                            <h4>Physical Health</h4>
+                            <p class="text-muted">Improve your posture, flexibility, and strength with our curated yoga
+                                flows.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card-luxury">
+                            <img src="https://images.unsplash.com/photo-1510894347713-fc3ed6fdf539?auto=format&fit=crop&q=80&w=200"
+                                alt="Mental Clarity" class="rounded-circle mx-auto mb-4 shadow-sm" width="80"
+                                height="80" style="object-fit: cover; border: 2px solid var(--gold);">
+                            <h4>Mental Clarity</h4>
+                            <p class="text-muted">Reduce stress and anxiety through meditation and breathing techniques.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card-luxury">
+                            <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&q=80&w=200"
+                                alt="Luxury Spa" class="rounded-circle mx-auto mb-4 shadow-sm" width="80" height="80"
+                                style="object-fit: cover; border: 2px solid var(--gold);">
+                            <h4>Luxury Spa</h4>
+                            <p class="text-muted">Relax in our premium facilities after your session for total
+                                rejuvenation.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Classes Section -->
+        <section class="section-py bg-soft">
+            <div class="container">
+                <div class="row mb-5 text-center">
+                    <div class="col-12">
+                        <h6 class="text-uppercase fw-bold gold-text mb-2">Programs</h6>
+                        <h2 class="mb-3">Explore Our Classes</h2>
+                        <p class="text-muted max-w-700 mx-auto">From high-intensity power yoga to restorative
+                            meditation, we offer a variety of classes suited for all levels of experience.</p>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card bg-soft border-0 shadow-sm h-100 rounded-4 overflow-hidden text-start">
+                            <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&q=80&w=400"
+                                class="card-img-top" alt="Vinyasa Flow" style="height: 200px; object-fit: cover;">
+                            <div class="card-body p-4">
+                                <h5 class="card-title">Vinyasa Flow</h5>
+                                <p class="card-text text-muted small">Dynamic movement synchronized with breath for
+                                    strength and flexibility.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card bg-soft border-0 shadow-sm h-100 rounded-4 overflow-hidden text-start">
+                            <img src="https://images.unsplash.com/photo-1447452001602-7090c7ab2db3?auto=format&fit=crop&q=80&w=400"
+                                class="card-img-top" alt="Hatha Yoga" style="height: 200px; object-fit: cover;">
+                            <div class="card-body p-4">
+                                <h5 class="card-title">Hatha Yoga</h5>
+                                <p class="card-text text-muted small">Gentle, slow-paced class focusing on foundational
+                                    poses and alignment.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card bg-soft border-0 shadow-sm h-100 rounded-4 overflow-hidden text-start">
+                            <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&q=80&w=400"
+                                class="card-img-top" alt="Yin Yoga" style="height: 200px; object-fit: cover;">
+                            <div class="card-body p-4">
+                                <h5 class="card-title">Yin Yoga</h5>
+                                <p class="card-text text-muted small">Deep stretching and holding poses to target
+                                    connective tissues.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card bg-soft border-0 shadow-sm h-100 rounded-4 overflow-hidden text-start">
+                            <img src="https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?auto=format&fit=crop&q=80&w=400"
+                                class="card-img-top" alt="Meditation" style="height: 200px; object-fit: cover;">
+                            <div class="card-body p-4">
+                                <h5 class="card-title">Meditation</h5>
+                                <p class="card-text text-muted small">Guided mindfulness sessions to clear the mind and
+                                    reduce stress.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="section-py">
+            <div class="container">
+                <div class="row align-items-center mb-5">
+                    <div class="col-md-8">
+                        <h6 class="text-uppercase fw-bold gold-text mb-2">Testimonials</h6>
+                        <h2 class="mb-0">What Our Members Say</h2>
+                    </div>
+                    <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                        <a href="about.html" class="btn btn-outline-luxury">Read More</a>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="p-4 bg-soft rounded-4 h-100">
+                            <i class="bi bi-star-fill gold-text"></i>
+                            <i class="bi bi-star-fill gold-text"></i>
+                            <i class="bi bi-star-fill gold-text"></i>
+                            <i class="bi bi-star-fill gold-text"></i>
+                            <i class="bi bi-star-fill gold-text"></i>
+                            <p class="fst-italic mt-3 mb-4">"The instructors here are absolutely phenomenal. Joining
+                                this studio was the best decision I've made for my physical and mental well-being this
+                                year."</p>
+                            <div class="d-flex align-items-center gap-3">
+                                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=100"
+                                    class="rounded-circle" alt="User" width="50" height="50" style="object-fit: cover;">
+                                <div>
+                                    <h6 class="mb-0">Sarah Jenkins</h6>
+                                    <small class="text-muted">Member since 2024</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="p-4 bg-soft rounded-4 h-100">
+                            <i class="bi bi-star-fill gold-text"></i>
+                            <i class="bi bi-star-fill gold-text"></i>
+                            <i class="bi bi-star-fill gold-text"></i>
+                            <i class="bi bi-star-fill gold-text"></i>
+                            <i class="bi bi-star-half gold-text"></i>
+                            <p class="fst-italic mt-3 mb-4">"A beautiful, serene environment perfectly suited for deep
+                                meditation and challenging yoga sessions. I look forward to my visits every single
+                                week."</p>
+                            <div class="d-flex align-items-center gap-3">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=100"
+                                    class="rounded-circle" alt="User" width="50" height="50" style="object-fit: cover;">
+                                <div>
+                                    <h6 class="mb-0">David Chen</h6>
+                                    <small class="text-muted">Member since 2023</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Expert Instructors -->
+        <section class="section-py bg-soft">
+            <div class="container pb-5">
+                <div class="row align-items-center mb-5">
+                    <div class="col-md-8">
+                        <h6 class="text-uppercase fw-bold gold-text mb-2">Our Team</h6>
+                        <h2 class="mb-0">Meet The Masters</h2>
+                    </div>
+                    <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                        <a href="about.html" class="btn btn-outline-luxury">View All Instructors</a>
+                    </div>
+                </div>
+                <div class="row g-4 text-center">
+                    <div class="col-md-4">
+                        <div class="card border-0 bg-transparent h-100">
+                            <img src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba?auto=format&fit=crop&q=80&w=400"
+                                class="rounded-circle mx-auto mb-4" alt="Elena Rostova" width="200" height="200"
+                                style="object-fit: cover; border: 4px solid var(--gold);">
+                            <div class="card-body px-0">
+                                <h4 class="mb-1">Elena Rostova</h4>
+                                <p class="text-muted gold-text mb-3">Vinyasa & Ashtanga</p>
+                                <p class="small text-muted mb-4 px-3">Over 15 years blending dynamic flow with mindful
+                                    breathwork.</p>
+                                <div class="d-flex justify-content-center gap-2">
+                                    <a href="#" class="btn btn-sm btn-outline-luxury rounded-circle text-center"
+                                        style="width: 35px; height: 35px; padding: 5px;"><i
+                                            class="bi bi-instagram"></i></a>
+                                    <a href="#" class="btn btn-sm btn-outline-luxury rounded-circle text-center"
+                                        style="width: 35px; height: 35px; padding: 5px;"><i
+                                            class="bi bi-twitter-x"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 bg-transparent h-100">
+                            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=400"
+                                class="rounded-circle mx-auto mb-4" alt="Instructor" width="200" height="200"
+                                style="object-fit: cover; border: 4px solid var(--gold);">
+                            <div class="card-body px-0">
+                                <h4 class="mb-1">Marcus Lee</h4>
+                                <p class="text-muted gold-text mb-3">Meditation & Yin Yoga</p>
+                                <p class="small text-muted mb-4 px-3">Specializes in restorative practices to heal the
+                                    mind and body.</p>
+                                <div class="d-flex justify-content-center gap-2">
+                                    <a href="#" class="btn btn-sm btn-outline-luxury rounded-circle text-center"
+                                        style="width: 35px; height: 35px; padding: 5px;"><i
+                                            class="bi bi-instagram"></i></a>
+                                    <a href="#" class="btn btn-sm btn-outline-luxury rounded-circle text-center"
+                                        style="width: 35px; height: 35px; padding: 5px;"><i
+                                            class="bi bi-facebook"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 bg-transparent h-100">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=400"
+                                class="rounded-circle mx-auto mb-4" alt="Instructor" width="200" height="200"
+                                style="object-fit: cover; border: 4px solid var(--gold);">
+                            <div class="card-body px-0">
+                                <h4 class="mb-1">Sophia Martinez</h4>
+                                <p class="text-muted gold-text mb-3">Hatha & Prenatal</p>
+                                <p class="small text-muted mb-4 px-3">Creates a nurturing and empowering space for all
+                                    levels.</p>
+                                <div class="d-flex justify-content-center gap-2">
+                                    <a href="#" class="btn btn-sm btn-outline-luxury rounded-circle text-center"
+                                        style="width: 35px; height: 35px; padding: 5px;"><i
+                                            class="bi bi-instagram"></i></a>
+                                    <a href="#" class="btn btn-sm btn-outline-luxury rounded-circle text-center"
+                                        style="width: 35px; height: 35px; padding: 5px;"><i
+                                            class="bi bi-twitter-x"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Membership Plans -->
+        <section class="section-py">
+            <div class="container text-center">
+                <div class="row justify-content-center mb-5">
+                    <div class="col-lg-7">
+                        <h6 class="text-uppercase fw-bold gold-text mb-2">Pricing</h6>
+                        <h2 class="mb-3">Choose Your Path</h2>
+                        <p class="text-muted">Flexible memberships tailored to support your ongoing journey of wellness.
+                        </p>
+                    </div>
+                </div>
+                <div class="row g-4 justify-content-center align-items-center">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card border-0 shadow-sm rounded-4 h-100 p-4">
+                            <div class="card-body">
+                                <h5 class="text-uppercase gold-text fw-bold mb-3">Standard</h5>
+                                <h2 class="display-5 fw-bold mb-4">$89<span class="fs-6 text-muted fw-normal">/mo</span>
+                                </h2>
+                                <ul class="list-unstyled text-start mb-5">
+                                    <li class="mb-3"><i class="bi bi-check-circle-fill gold-text me-2"></i> 8 Classes
+                                        Per Month</li>
+                                    <li class="mb-3"><i class="bi bi-check-circle-fill gold-text me-2"></i> Basic Studio
+                                        Access</li>
+                                    <li class="mb-3 text-muted"><i class="bi bi-x-circle me-2"></i> <del>Spa
+                                            Access</del></li>
+                                </ul>
+                                <a href="pricing.html" class="btn btn-outline-luxury w-100 py-3">Select Plan</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div
+                            class="card border-0 shadow-lg rounded-4 h-100 p-4 position-relative overflow-hidden bg-dark text-white">
+                            <div
+                                class="position-absolute top-0 end-0 bg-gold text-dark px-3 py-1 fw-bold fs-7 rounded-bottom-start shadow">
+                                Most Popular</div>
+                            <div class="card-body pt-5">
+                                <h5 class="text-uppercase gold-text fw-bold mb-3">Unlimited</h5>
+                                <h2 class="display-5 fw-bold mb-4 text-white">$149<span
+                                        class="fs-6 opacity-50 fw-normal">/mo</span></h2>
+                                <ul class="list-unstyled text-start mb-5">
+                                    <li class="mb-3"><i class="bi bi-check-circle-fill gold-text me-2"></i> Unlimited
+                                        Classes</li>
+                                    <li class="mb-3"><i class="bi bi-check-circle-fill gold-text me-2"></i> Priority
+                                        Booking</li>
+                                    <li class="mb-3"><i class="bi bi-check-circle-fill gold-text me-2"></i> Full Spa
+                                        Access</li>
+                                    <li class="mb-3"><i class="bi bi-check-circle-fill gold-text me-2"></i> 1 Free
+                                        Workshop/mo</li>
+                                </ul>
+                                <a href="pricing.html" class="btn btn-luxury w-100 py-3">Select Premium</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section-py bg-emerald text-white">
+            <div class="container text-center">
+                <h2 class="text-white mb-4">Ready to Start Your Transformation?</h2>
+                <p class="lead mb-5 opacity-75">Join our community today and receive a complimentary private session.
+                </p>
+                <a href="register.html" class="btn btn-outline-luxury border-white text-white">Get Started Now</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-5 mb-5">
+                <div class="col-lg-4">
+                    <a href="index.html" class="navbar-brand mb-4 d-inline-block">
+                        <i class="bi bi-flower1"></i>
+                        <span>Yoga Studio</span>
+                    </a>
+                    <p class="mb-4">Our studio is dedicated to providing a luxurious and peaceful environment for
+                        practitioners of all levels. Discover the power of mindfulness with us.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="fs-4 text-white opacity-50 hover-opacity-100"><i
+                                class="bi bi-facebook"></i></a>
+                        <a href="#" class="fs-4 text-white opacity-50 hover-opacity-100"><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="#" class="fs-4 text-white opacity-50 hover-opacity-100"><i
+                                class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-2">
+                    <h5>Company</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="footer-link">About Us</a></li>
+                        <li><a href="services.html" class="footer-link">Services</a></li>
+                        <li><a href="blog.html" class="footer-link">Blog</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 col-lg-2">
+                    <h5>Support</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="#" class="footer-link">Terms of Use</a></li>
+                        <li><a href="#" class="footer-link">FAQ</a></li>
+                        <li><a href="pricing.html" class="footer-link">Membership</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 col-lg-4">
+                    <h5>Newsletter</h5>
+                    <p class="small mb-4">Stay updated with our latest news and events.</p>
+                    <form class="d-flex gap-2">
+                        <input type="email" class="form-control" placeholder="Email Address">
+                        <button class="btn btn-luxury px-3"><i class="bi bi-send"></i></button>
+                    </form>
+                </div>
+            </div>
+            <hr class="opacity-10">
+            <p class="text-center small mb-0">© 2026 Yoga Studio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

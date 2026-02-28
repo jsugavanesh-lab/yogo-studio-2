@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Yoga Studio</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <a href="index.html" class="navbar-brand">
+                    <i class="bi bi-flower1"></i>
+                    <span>Yoga Studio</span>
+                </a>
+                <nav class="desktop-nav align-items-center">
+                    <ul class="nav">
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Home</a>
+                            <ul class="dropdown-menu border-0 shadow-sm">
+                                <li><a class="dropdown-item" href="index.html">Home 1 (Classic)</a></li>
+                                <li><a class="dropdown-item" href="home-2.html">Home 2 (Mindfulness)</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                        <li class="nav-item"><a href="services.html" class="nav-link active">Services</a></li>
+                        <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                        <li class="nav-item"><a href="pricing.html" class="nav-link">Pricing</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="d-flex align-items-center gap-2 gap-md-3">
+                    <div id="theme-toggle" class="theme-toggle"><i class="bi bi-moon-stars"></i></div>
+
+                    <!-- Actions -->
+                    <div class="d-flex gap-2">
+                        <a href="login.html" class="btn btn-outline-luxury py-2 px-2 px-md-3" title="Login">
+                            <span class="d-none d-lg-inline">Login</span>
+                            <i class="bi bi-person-circle d-inline d-lg-none fs-4"></i>
+                        </a>
+                        <a href="dashboard.html" class="btn btn-luxury py-2 px-2 px-md-3" title="Dashboard">
+                            <span class="d-none d-lg-inline">Dashboard</span>
+                            <i class="bi bi-grid-fill d-inline d-lg-none fs-4"></i>
+                        </a>
+                    </div>
+
+                    <button class="mobile-toggle btn fs-2 text-white p-0 ms-1" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#mobileMenu"><i class="bi bi-list"></i></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu (Offcanvas) -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+        <div class="offcanvas-header border-bottom-gold-20">
+            <h5 class="offcanvas-title offcanvas-logo">
+                <i class="bi bi-flower1 gold-text"></i>
+                <span>Yoga Studio</span>
+            </h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <ul class="nav flex-column mb-auto">
+                <li class="nav-item">
+                    <a class="nav-link d-flex justify-content-between align-items-center" data-bs-toggle="collapse"
+                        href="#homeSubmenu">
+                        Home <i class="bi bi-chevron-down small"></i>
+                    </a>
+                    <div class="collapse collapse" id="homeSubmenu">
+                        <ul class="nav flex-column ps-3 mb-2">
+                            <li><a href="index.html" class="nav-link border-bottom-0 py-2">Home 1</a></li>
+                            <li><a href="home-2.html" class="nav-link border-bottom-0 py-2 text-white-50">Home 2</a>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="services.html" class="nav-link active">Services</a></li>
+                <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                <li class="nav-item"><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+            </ul>
+
+            <div class="mt-4 pt-4 border-top border-white-10">
+                <div class="d-grid gap-3 mb-4">
+                    <a href="login.html" class="btn btn-outline-luxury w-100">Login</a>
+                    <a href="register.html" class="btn btn-luxury offcanvas-cta w-100">Get Started</a>
+                </div>
+
+                <div class="offcanvas-social d-flex justify-content-center gap-3">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#"><i class="bi bi-youtube"></i></a>
+                </div>
+                <div class="text-center mt-3">
+                    <small class="text-white-50">© 2026 Yoga Studio</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Page Header -->
+        <section class="section-py bg-soft text-center">
+            <div class="container">
+                <h1 class="display-3 mb-3">Our <span class="gold-text">Services</span></h1>
+                <p class="lead opacity-75">Explore our wide range of yoga and wellness classes.</p>
+            </div>
+        </section>
+
+        <!-- Services Grid -->
+        <section class="section-py">
+            <div class="container">
+                <div class="row g-4">
+                    <!-- Hatha Yoga -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card-luxury">
+                            <img src="https://images.unsplash.com/photo-1599447421416-3414500d18a5?auto=format&fit=crop&q=80&w=600"
+                                alt="Hatha Yoga" class="img-fluid rounded-4 mb-4 shadow-sm">
+                            <h4>Hatha Yoga</h4>
+                            <p class="text-muted">A gentle practice that focuses on physical postures and breathing
+                                techniques to build foundation.</p>
+                            <a href="service-details.html" class="btn btn-outline-luxury mt-3 w-100">Details &
+                                Booking</a>
+                        </div>
+                    </div>
+                    <!-- Vinyasa Flow -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card-luxury">
+                            <img src="https://images.unsplash.com/photo-1603988363607-e1e4a66962c6?auto=format&fit=crop&q=80&w=600"
+                                alt="Vinyasa Flow" class="img-fluid rounded-4 mb-4 shadow-sm">
+                            <h4>Vinyasa Flow</h4>
+                            <p class="text-muted">A dynamic sequence of postures synchronized with the breath for a
+                                full-body workout.</p>
+                            <a href="service-details.html" class="btn btn-outline-luxury mt-3 w-100">Details &
+                                Booking</a>
+                        </div>
+                    </div>
+                    <!-- Meditation -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card-luxury">
+                            <img src="https://images.unsplash.com/photo-1593164842264-854604db2260?auto=format&fit=crop&q=80&w=600"
+                                alt="Meditation" class="img-fluid rounded-4 mb-4 shadow-sm">
+                            <h4>Mindfulness Meditation</h4>
+                            <p class="text-muted">Guidance to quiet the mind, reduce stress, and improve focus in
+                                everyday life.</p>
+                            <a href="service-details.html" class="btn btn-outline-luxury mt-3 w-100">Details &
+                                Booking</a>
+                        </div>
+                    </div>
+                    <!-- Pranayama -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card-luxury">
+                            <img src="https://images.unsplash.com/photo-1552286450-4a669f880062?auto=format&fit=crop&q=80&w=600"
+                                alt="Pranayama" class="img-fluid rounded-4 mb-4 shadow-sm">
+                            <h4>Pranayama</h4>
+                            <p class="text-muted">Master the art of breathing to control and expand your vital life
+                                force energy.</p>
+                            <a href="service-details.html" class="btn btn-outline-luxury mt-3 w-100">Details &
+                                Booking</a>
+                        </div>
+                    </div>
+                    <!-- Power Yoga -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card-luxury">
+                            <img src="https://images.unsplash.com/photo-1517438322307-e67111335449?auto=format&fit=crop&q=80&w=600"
+                                alt="Power Yoga" class="img-fluid rounded-4 mb-4 shadow-sm">
+                            <h4>Power Yoga</h4>
+                            <p class="text-muted">A vigorous, fitness-based approach to vinyasa-style yoga that builds
+                                heat and strength.</p>
+                            <a href="service-details.html" class="btn btn-outline-luxury mt-3 w-100">Details &
+                                Booking</a>
+                        </div>
+                    </div>
+                    <!-- Private Session -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card-luxury">
+                            <img src="https://images.unsplash.com/photo-1566501206188-5dd0cf160a0e?auto=format&fit=crop&q=80&w=600"
+                                alt="Private" class="img-fluid rounded-4 mb-4 shadow-sm">
+                            <h4>Private Coaching</h4>
+                            <p class="text-muted">One-on-one sessions tailored to your specific goals, level, and
+                                physical needs.</p>
+                            <a href="service-details.html" class="btn btn-outline-luxury mt-3 w-100">Details &
+                                Booking</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="pt-5">
+        <div class="container">
+            <div class="row g-5 mb-5">
+                <div class="col-lg-4">
+                    <a href="index.html" class="navbar-brand mb-4 d-inline-block">
+                        <i class="bi bi-flower1"></i>
+                        <span>Yoga Studio</span>
+                    </a>
+                    <p class="mb-4">Our studio is dedicated to providing a luxurious and peaceful environment for
+                        practitioners of all levels. Discover the power of mindfulness with us.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="fs-4 text-white opacity-50 hover-opacity-100"><i
+                                class="bi bi-facebook"></i></a>
+                        <a href="#" class="fs-4 text-white opacity-50 hover-opacity-100"><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="#" class="fs-4 text-white opacity-50 hover-opacity-100"><i
+                                class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-2">
+                    <h5>Company</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="footer-link">About Us</a></li>
+                        <li><a href="services.html" class="footer-link">Services</a></li>
+                        <li><a href="blog.html" class="footer-link">Blog</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 col-lg-2">
+                    <h5>Support</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="#" class="footer-link">Terms of Use</a></li>
+                        <li><a href="#" class="footer-link">FAQ</a></li>
+                        <li><a href="pricing.html" class="footer-link">Membership</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 col-lg-4">
+                    <h5>Newsletter</h5>
+                    <p class="small mb-4">Stay updated with our latest news and events.</p>
+                    <form class="d-flex gap-2">
+                        <input type="email" class="form-control" placeholder="Email Address">
+                        <button class="btn btn-luxury px-3"><i class="bi bi-send"></i></button>
+                    </form>
+                </div>
+            </div>
+            <hr class="opacity-10">
+            <p class="text-center small mb-0">© 2026 Yoga Studio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top"><i class="bi bi-arrow-up"></i></button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

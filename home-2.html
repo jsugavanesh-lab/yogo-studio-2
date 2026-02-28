@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meditation & Mindfulness | Yoga Studio</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Header (Same as index.html) -->
+    <header>
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <a href="index.html" class="navbar-brand">
+                    <i class="bi bi-flower1"></i>
+                    <span>Yoga Studio</span>
+                </a>
+                <nav class="desktop-nav align-items-center">
+                    <ul class="nav">
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Home</a>
+                            <ul class="dropdown-menu border-0 shadow-sm">
+                                <li><a class="dropdown-item" href="index.html">Home 1 (Classic)</a></li>
+                                <li><a class="dropdown-item" href="home-2.html">Home 2 (Mindfulness)</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                        <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                        <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                        <li class="nav-item"><a href="pricing.html" class="nav-link">Pricing</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="d-flex align-items-center gap-2 gap-md-3">
+                    <div id="theme-toggle" class="theme-toggle"><i class="bi bi-moon-stars"></i></div>
+
+                    <!-- Actions -->
+                    <div class="d-flex gap-2">
+                        <a href="login.html" class="btn btn-outline-luxury py-2 px-2 px-md-3" title="Login">
+                            <span class="d-none d-lg-inline">Login</span>
+                            <i class="bi bi-person-circle d-inline d-lg-none fs-4"></i>
+                        </a>
+                        <a href="dashboard.html" class="btn btn-luxury py-2 px-2 px-md-3" title="Dashboard">
+                            <span class="d-none d-lg-inline">Dashboard</span>
+                            <i class="bi bi-grid-fill d-inline d-lg-none fs-4"></i>
+                        </a>
+                    </div>
+
+                    <button class="mobile-toggle btn fs-2 text-white p-0 ms-1" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#mobileMenu"><i class="bi bi-list"></i></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu (Offcanvas) -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+        <div class="offcanvas-header border-bottom-gold-20">
+            <h5 class="offcanvas-title offcanvas-logo">
+                <i class="bi bi-flower1 gold-text"></i>
+                <span>Yoga Studio</span>
+            </h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <ul class="nav flex-column mb-auto">
+                <li class="nav-item">
+                    <a class="nav-link d-flex justify-content-between align-items-center" data-bs-toggle="collapse"
+                        href="#homeSubmenu">
+                        Home <i class="bi bi-chevron-down small"></i>
+                    </a>
+                    <div class="collapse" id="homeSubmenu">
+                        <ul class="nav flex-column ps-3 mb-2">
+                            <li><a href="index.html" class="nav-link border-bottom-0 py-2 text-white-50">Home 1</a></li>
+                            <li><a href="home-2.html" class="nav-link active border-bottom-0 py-2">Home 2</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                <li class="nav-item"><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+            </ul>
+
+            <div class="mt-4 pt-4 border-top border-white-10">
+                <div class="d-grid gap-3 mb-4">
+                    <a href="login.html" class="btn btn-outline-luxury w-100">Login</a>
+                    <a href="register.html" class="btn btn-luxury offcanvas-cta w-100">Get Started</a>
+                </div>
+
+                <div class="offcanvas-social d-flex justify-content-center gap-3">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#"><i class="bi bi-youtube"></i></a>
+                </div>
+                <div class="text-center mt-3">
+                    <small class="text-white-50">© 2026 Yoga Studio</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Meditation Hero -->
+        <section class="section-py bg-soft text-center">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <blockquote class="blockquote mb-5">
+                            <i class="bi bi-quote fs-1 gold-text"></i>
+                            <h1 class="display-4 fw-bold italic my-4">"Meditation is the art of seeing things as they
+                                are, without judgment."</h1>
+                        </blockquote>
+                        <p class="lead mb-5">Discover a more mindful way of living with our specialized meditation
+                            programs designed for the busy modern professional.</p>
+                        <div class="d-flex justify-content-center gap-3">
+                            <a href="services.html" class="btn btn-luxury px-5">Start Free Trial</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lifestyle Focus -->
+        <section class="section-py">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 order-lg-2">
+                        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&q=80&w=800"
+                            alt="Mindfulness" class="img-fluid rounded-4 shadow">
+                    </div>
+                    <div class="col-lg-6 order-lg-1">
+                        <h2 class="mb-4">Live a More <span class="gold-text">Conscious Life</span></h2>
+                        <p class="mb-4">Our studio focuses on more than just physical exercise; we help you integrate
+                            mindfulness into your everyday routine.</p>
+                        <div class="list-group list-group-flush mb-5">
+                            <div class="list-group-item bg-transparent border-0 px-0 d-flex gap-3">
+                                <i class="bi bi-check-circle-fill gold-text fs-4"></i>
+                                <div>
+                                    <h5 class="mb-1">Daily Guided Meditations</h5>
+                                    <p class="text-muted mb-0">Join our morning and evening sessions to center your
+                                        mind.</p>
+                                </div>
+                            </div>
+                            <div class="list-group-item bg-transparent border-0 px-0 d-flex gap-3">
+                                <i class="bi bi-check-circle-fill gold-text fs-4"></i>
+                                <div>
+                                    <h5 class="mb-1">Stress Management</h5>
+                                    <p class="text-muted mb-0">Learn techniques to handle work and life pressure with
+                                        grace.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Upcoming Retreats -->
+        <section class="section-py bg-soft">
+            <div class="container text-center">
+                <div class="row justify-content-center mb-5">
+                    <div class="col-lg-7">
+                        <h6 class="text-uppercase fw-bold gold-text mb-2">Events</h6>
+                        <h2 class="mb-4">Upcoming Retreats</h2>
+                        <p class="text-muted">Immerse yourself fully in peace with our weekend retreats, guided by
+                            master instructors in beautiful, serene environments.</p>
+                    </div>
+                </div>
+                <div class="row g-4 text-start">
+                    <div class="col-md-6">
+                        <div class="position-relative overflow-hidden rounded-4 shadow-sm h-100">
+                            <img src="https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&q=80&w=800"
+                                alt="Mountain Retreat" class="img-fluid w-100 h-100"
+                                style="object-fit: cover; min-height: 350px;">
+                            <div class="position-absolute bottom-0 start-0 w-100 p-4 bg-gradient-dark text-white">
+                                <span class="badge bg-gold text-dark mb-2">Aug 15 - Aug 18</span>
+                                <h4 class="text-white mb-2">Silent Mountain Retreat</h4>
+                                <p class="mb-3 opacity-75 small">Disconnect completely and discover profound inner
+                                    silence amidst nature.</p>
+                                <a href="services.html" class="text-white text-decoration-none fw-bold"
+                                    style="border-bottom: 2px solid var(--gold);">Explore Details <i
+                                        class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="position-relative overflow-hidden rounded-4 shadow-sm h-100">
+                            <img src="https://images.unsplash.com/photo-1499810631641-541e76d678a2?auto=format&fit=crop&q=80&w=800"
+                                alt="Coastal Escape" class="img-fluid w-100 h-100"
+                                style="object-fit: cover; min-height: 350px;">
+                            <div class="position-absolute bottom-0 start-0 w-100 p-4 bg-gradient-dark text-white">
+                                <span class="badge bg-gold text-dark mb-2">Sep 05 - Sep 08</span>
+                                <h4 class="text-white mb-2">Coastal Rejuvenation</h4>
+                                <p class="mb-3 opacity-75 small">Ocean breezes and guided meditation to restore your
+                                    vital energy.</p>
+                                <a href="services.html" class="text-white text-decoration-none fw-bold"
+                                    style="border-bottom: 2px solid var(--gold);">Explore Details <i
+                                        class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mindful Benefits List -->
+        <section class="section-py">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <h6 class="text-uppercase fw-bold gold-text mb-2">Transform Your Life</h6>
+                        <h2 class="mb-4">The Science of Stillness</h2>
+                        <p class="mb-4 text-muted">A regular meditation practice fundamentally changes your brain
+                            structure, leading to profound benefits in both personal and professional spheres.</p>
+
+                        <div class="d-flex flex-column gap-4">
+                            <div class="d-flex gap-3">
+                                <div class="bg-soft rounded-circle d-flex align-items-center justify-content-center shrink-0"
+                                    style="width: 60px; height: 60px;">
+                                    <i class="bi bi-brain fs-3 gold-text"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-2">Enhanced Focus</h5>
+                                    <p class="text-muted small mb-0">Improve your concentration span and ability to
+                                        block out distractions in an increasingly noisy world.</p>
+                                </div>
+                            </div>
+                            <div class="d-flex gap-3">
+                                <div class="bg-soft rounded-circle d-flex align-items-center justify-content-center shrink-0"
+                                    style="width: 60px; height: 60px;">
+                                    <i class="bi bi-lungs fs-3 gold-text"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-2">Emotional Resilience</h5>
+                                    <p class="text-muted small mb-0">Develop the capacity to respond mindfully to
+                                        challenges rather than reacting impulsively under stress.</p>
+                                </div>
+                            </div>
+                            <div class="d-flex gap-3">
+                                <div class="bg-soft rounded-circle d-flex align-items-center justify-content-center shrink-0"
+                                    style="width: 60px; height: 60px;">
+                                    <i class="bi bi-moon-stars fs-3 gold-text"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-2">Deep Rest</h5>
+                                    <p class="text-muted small mb-0">Experience significantly better sleep quality and
+                                        wake up feeling genuinely restored and energized.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="row g-3">
+                            <div class="col-6 mt-5">
+                                <img src="https://images.unsplash.com/photo-1528319725582-ddc096101511?auto=format&fit=crop&q=80&w=400"
+                                    alt="Meditation" class="img-fluid rounded-4 shadow-sm w-100 h-100"
+                                    style="object-fit: cover; min-height: 250px;">
+                            </div>
+                            <div class="col-6">
+                                <img src="https://images.unsplash.com/photo-1554284126-aa88f22d8b74?auto=format&fit=crop&q=80&w=400"
+                                    alt="Peace" class="img-fluid rounded-4 shadow-sm w-100 h-100"
+                                    style="object-fit: cover; min-height: 250px;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Articles/Blog -->
+        <section class="section-py bg-soft">
+            <div class="container">
+                <div class="row mb-5 text-center">
+                    <div class="col-12">
+                        <h6 class="text-uppercase fw-bold gold-text mb-2">Wisdom</h6>
+                        <h2 class="mb-3">Latest Mindfulness Insights</h2>
+                        <p class="text-muted max-w-700 mx-auto">Read our latest articles on mindful living, meditation
+                            techniques, and cultivating inner peace.</p>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm h-100 rounded-4 overflow-hidden bg-white">
+                            <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&q=80&w=600"
+                                class="card-img-top" alt="Blog" style="height: 220px; object-fit: cover;">
+                            <div class="card-body p-4 text-start">
+                                <p class="text-muted small mb-2"><i class="bi bi-calendar-event me-2"></i>Oct 12, 2025
+                                </p>
+                                <h5 class="card-title fw-bold mb-3"><a href="blog.html"
+                                        class="text-dark text-decoration-none hover-gold transition-all">5 Minute Daily
+                                        Habits for A Calm Mind</a></h5>
+                                <p class="card-text text-muted small mb-4">You don't need an hour to find peace.
+                                    Integrating these 5-minute practices into your routine will transform your day...
+                                </p>
+                                <a href="blog.html" class="fw-bold gold-text text-decoration-none">Read Article <i
+                                        class="bi bi-arrow-right ms-1"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm h-100 rounded-4 overflow-hidden bg-white">
+                            <img src="https://images.unsplash.com/photo-1593811167562-9cef47bfc4d7?auto=format&fit=crop&q=80&w=600"
+                                class="card-img-top" alt="Blog" style="height: 220px; object-fit: cover;">
+                            <div class="card-body p-4 text-start">
+                                <p class="text-muted small mb-2"><i class="bi bi-calendar-event me-2"></i>Oct 05, 2025
+                                </p>
+                                <h5 class="card-title fw-bold mb-3"><a href="blog.html"
+                                        class="text-dark text-decoration-none hover-gold transition-all">The Difference
+                                        Between Yoga and Meditation</a></h5>
+                                <p class="card-text text-muted small mb-4">Explore the distinct benefits of both
+                                    practices and learn how combining them creates the ultimate wellness routine...</p>
+                                <a href="blog.html" class="fw-bold gold-text text-decoration-none">Read Article <i
+                                        class="bi bi-arrow-right ms-1"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm h-100 rounded-4 overflow-hidden bg-white">
+                            <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&q=80&w=600"
+                                class="card-img-top" alt="Breathwork and Mindfulness"
+                                style="height: 220px; object-fit: cover;">
+                            <div class="card-body p-4 text-start">
+                                <p class="text-muted small mb-2"><i class="bi bi-calendar-event me-2"></i>Sep 28, 2025
+                                </p>
+                                <h5 class="card-title fw-bold mb-3"><a href="blog.html"
+                                        class="text-dark text-decoration-none hover-gold transition-all">Breathwork 101:
+                                        Starting Your Journey</a></h5>
+                                <p class="card-text text-muted small mb-4">Your breath is the anchor to the present
+                                    moment. Discover fundamental breathing techniques to calm your nervous system...</p>
+                                <a href="blog.html" class="fw-bold gold-text text-decoration-none">Read Article <i
+                                        class="bi bi-arrow-right ms-1"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-5">
+                    <a href="blog.html" class="btn btn-outline-luxury px-4">View All Articles</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Virtual Studio Tour -->
+        <section class="section-py text-white"
+            style="background: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.9)), url('https://images.unsplash.com/photo-1545208393-5963720c1ca6?auto=format&fit=crop&q=80&w=1200') center/cover no-repeat;">
+            <div class="container text-center py-5">
+                <a href="#"
+                    class="d-inline-flex align-items-center justify-content-center bg-gold text-dark rounded-circle mb-4 hover-scale transition-all"
+                    style="width: 80px; height: 80px;">
+                    <i class="bi bi-play-fill fs-1 ms-1"></i>
+                </a>
+                <h2 class="text-white mb-3">Experience Our Sanctuary</h2>
+                <p class="lead opacity-75 max-w-700 mx-auto">Take a virtual tour of our state-of-the-art facilities,
+                    meditation rooms, and luxury spa.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="pt-5">
+        <div class="container">
+            <div class="row g-5 mb-5">
+                <div class="col-lg-4">
+                    <a href="index.html" class="navbar-brand mb-4 d-inline-block">
+                        <i class="bi bi-flower1"></i>
+                        <span>Yoga Studio</span>
+                    </a>
+                    <p class="mb-4">Our studio is dedicated to providing a luxurious and peaceful environment for
+                        practitioners of all levels. Discover the power of mindfulness with us.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="fs-4 text-white opacity-50 hover-opacity-100"><i
+                                class="bi bi-facebook"></i></a>
+                        <a href="#" class="fs-4 text-white opacity-50 hover-opacity-100"><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="#" class="fs-4 text-white opacity-50 hover-opacity-100"><i
+                                class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-2">
+                    <h5>Company</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="footer-link">About Us</a></li>
+                        <li><a href="services.html" class="footer-link">Services</a></li>
+                        <li><a href="blog.html" class="footer-link">Blog</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 col-lg-2">
+                    <h5>Support</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="#" class="footer-link">Terms of Use</a></li>
+                        <li><a href="#" class="footer-link">FAQ</a></li>
+                        <li><a href="pricing.html" class="footer-link">Membership</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 col-lg-4">
+                    <h5>Newsletter</h5>
+                    <p class="small mb-4">Stay updated with our latest news and events.</p>
+                    <form class="d-flex gap-2">
+                        <input type="email" class="form-control" placeholder="Email Address">
+                        <button class="btn btn-luxury px-3"><i class="bi bi-send"></i></button>
+                    </form>
+                </div>
+            </div>
+            <hr class="opacity-10">
+            <p class="text-center small mb-0">© 2026 Yoga Studio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="back-to-top" class="back-to-top"><i class="bi bi-arrow-up"></i></button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coming Soon | Yoga Studio</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="bg-emerald text-white">
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <a href="index.html" class="navbar-brand">
+                    <i class="bi bi-flower1"></i>
+                    <span>Yoga Studio</span>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="desktop-nav align-items-center">
+                    <ul class="nav">
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Home</a>
+                            <ul class="dropdown-menu border-0 shadow-sm">
+                                <li><a class="dropdown-item" href="index.html">Home 1 (Classic)</a></li>
+                                <li><a class="dropdown-item" href="home-2.html">Home 2 (Mindfulness)</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                        <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                        <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                        <li class="nav-item"><a href="pricing.html" class="nav-link">Pricing</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="d-flex align-items-center gap-2 gap-md-3">
+                    <!-- Theme Toggle -->
+                    <div id="theme-toggle" class="theme-toggle">
+                        <i class="bi bi-moon-stars"></i>
+                    </div>
+
+                    <!-- Actions -->
+                    <div class="d-flex gap-2">
+                        <a href="login.html" class="btn btn-outline-luxury py-2 px-2 px-md-3" title="Login">
+                            <span class="d-none d-lg-inline">Login</span>
+                            <i class="bi bi-person-circle d-inline d-lg-none fs-4"></i>
+                        </a>
+                        <a href="dashboard.html" class="btn btn-luxury py-2 px-2 px-md-3" title="Dashboard">
+                            <span class="d-none d-lg-inline">Dashboard</span>
+                            <i class="bi bi-grid-fill d-inline d-lg-none fs-4"></i>
+                        </a>
+                    </div>
+
+                    <!-- Mobile Toggle -->
+                    <button class="mobile-toggle btn fs-2 text-white p-0 ms-1" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#mobileMenu">
+                        <i class="bi bi-list"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu (Offcanvas) -->
+    <!-- Mobile Menu (Offcanvas) -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+        <div class="offcanvas-header border-bottom-gold-20">
+            <h5 class="offcanvas-title offcanvas-logo">
+                <i class="bi bi-flower1 gold-text"></i>
+                <span>Yoga Studio</span>
+            </h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <ul class="nav flex-column mb-auto">
+                <li class="nav-item">
+                    <a class="nav-link d-flex justify-content-between align-items-center" data-bs-toggle="collapse"
+                        href="#homeSubmenu">
+                        Home <i class="bi bi-chevron-down small"></i>
+                    </a>
+                    <div class="collapse collapse" id="homeSubmenu">
+                        <ul class="nav flex-column ps-3 mb-2">
+                            <li><a href="index.html" class="nav-link border-bottom-0 py-2 text-white-50">Home 1</a></li>
+                            <li><a href="home-2.html" class="nav-link border-bottom-0 py-2 text-white-50">Home 2</a>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                <li class="nav-item"><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+            </ul>
+
+            <div class="mt-4 pt-4 border-top border-white-10">
+                <div class="d-grid gap-3 mb-4">
+                    <a href="login.html" class="btn btn-outline-luxury w-100">Login</a>
+                    <a href="register.html" class="btn btn-luxury offcanvas-cta w-100">Get Started</a>
+                </div>
+
+                <div class="offcanvas-social d-flex justify-content-center gap-3">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#"><i class="bi bi-youtube"></i></a>
+                </div>
+                <div class="text-center mt-3">
+                    <small class="text-white-50">© 2026 Yoga Studio</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="min-vh-100 d-flex align-items-center justify-content-center text-center p-3">
+        <div class="col-lg-7">
+            <i class="bi bi-flower1 display-1 gold-text mb-4"></i>
+            <h1 class="display-3 fw-bold mb-3">Something <span class="gold-text">Beautiful</span> is Coming</h1>
+            <p class="lead mb-5 opacity-75">We are currently perfecting our new digital sanctuary. Stay tuned for a
+                transformative experience.</p>
+
+            <div class="row justify-content-center mb-5">
+                <div class="col-3 col-md-2 p-2">
+                    <div class="card p-3 bg-transparent border-gold text-white">
+                        <h2 class="mb-0">12</h2>
+                        <small>Days</small>
+                    </div>
+                </div>
+                <div class="col-3 col-md-2 p-2">
+                    <div class="card p-3 bg-transparent border-gold text-white">
+                        <h2 class="mb-0">08</h2>
+                        <small>Hrs</small>
+                    </div>
+                </div>
+                <div class="col-3 col-md-2 p-2">
+                    <div class="card p-3 bg-transparent border-gold text-white">
+                        <h2 class="mb-0">45</h2>
+                        <small>Min</small>
+                    </div>
+                </div>
+            </div>
+
+            <form class="bg-white p-2 rounded-pill shadow d-flex" style="max-width: 500px; margin: 0 auto;">
+                <input type="email" class="form-control border-0 rounded-pill px-4" placeholder="Enter your email...">
+                <button class="btn btn-luxury rounded-pill">Notify Me</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
